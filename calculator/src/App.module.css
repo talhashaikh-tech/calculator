@@ -1,0 +1,22 @@
+.calculator {
+  border: 1px solid rgba(57, 56, 56, 0.594);
+  box-shadow: 0 4px 8px 4px rgb(116, 80, 150);
+  background-color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+  height: 550px;
+  width: 350px;
+  border-radius: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 10px;
+  background: linear-gradient(to bottom, #8afa90, #91dbf0);
+  backdrop-filter: blur(5px);
+}
+
+
+
